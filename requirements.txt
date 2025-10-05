@@ -1,0 +1,27 @@
+# Core Agentic Framework
+langgraph==0.2.0
+langchain==0.1.20
+langchain-openai==0.1.0
+langchain-community==0.0.38
+
+# Tools & Integrations
+tavily-python==0.3.0
+sqlalchemy==2.0.25
+pandas==2.2.0
+python-dotenv==1.0.0
+numexpr==2.8.8
+
+# Vector Store & Embeddings
+faiss-cpu==1.7.4
+sentence-transformers==2.3.1
+tiktoken==0.5.2
+
+# Backend & Frontend
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+streamlit==1.31.0
+pydantic==2.6.0
+
+# Development
+pytest==8.0.0
+black==24.1.1
